@@ -5,7 +5,7 @@ group: knowevo
 title: "Hyperspherical State Geometry: Learning Normal State Manifolds for Temporal Anomaly Detection"
 authors: Wonseok Son, Jeonghyeon Park, Miock Han, Xiongnan Jin, Hyung-pil Jun, Sejin Chun
 kauthors: ["손원석", "박정현", "한미옥", "김웅남", "전형필", "천세진"]
-year: 2027
+year: 2026
 image: /images/papers/aaai2027.png
 ref: AAAI 2027
 journal: "AAAI Conference on Artificial Intelligence (AAAI)"
