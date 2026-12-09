@@ -1,7 +1,7 @@
 ---
 layout: post 
 title: The 35th ACM International Conference on Information and Knowledge Management (CIKM 2026) 연구 성과 발표
-description: ACM CIKM 2026 국제학술대회 참석 및 연구 성과 발표
+description: ACM CIKM 2026 국제학술대회 연구 성과 발표
 thumb: /images/blog/CIKM2026_Presentation.png
 author: DSL-Media
 ---
