@@ -1,4 +1,39 @@
 ---
+- repo: datascience-labs/HSG
+  title: HSG
+  owner: datascience-labs
+  description: "[AAAI 2027] Official implementation of Hyperspherical State Geometry: Learning Normal State Manifolds for Temporal Anomaly Detection."
+  url: "/projects/HSG/"
+  contributors:
+  - login: FarmingWon
+    avatar: https://avatars.githubusercontent.com/u/98411696?v=4&s=50
+    url: https://github.com/FarmingWon
+  commits:
+  - date: 2026-12-14 05:24:08.000000000 Z
+    message: Create index.md
+    url: https://github.com/datascience-labs/HSG/commit/8f083bb9c117e10462d5db6d8c9a09988d06bcff
+    author_login: FarmingWon
+    author_url: https://github.com/FarmingWon
+  - date: 2026-12-14 05:18:24.000000000 Z
+    message: Add files via upload
+    url: https://github.com/datascience-labs/HSG/commit/f2def61d4faaf2017e2c803520460ebff195b6ed
+    author_login: FarmingWon
+    author_url: https://github.com/FarmingWon
+  - date: 2026-12-14 05:16:59.000000000 Z
+    message: Add files via upload
+    url: https://github.com/datascience-labs/HSG/commit/811ae7016dfea3dd99488b22c188006a341fd4e5
+    author_login: FarmingWon
+    author_url: https://github.com/FarmingWon
+  - date: 2026-12-14 04:42:41.000000000 Z
+    message: Update LICENSE
+    url: https://github.com/datascience-labs/HSG/commit/40f1fce0b11de44f760777c7c6416d08c3cf7851
+    author_login: FarmingWon
+    author_url: https://github.com/FarmingWon
+  - date: 2026-12-14 04:42:06.000000000 Z
+    message: Update LICENSE
+    url: https://github.com/datascience-labs/HSG/commit/2b3098501fb70d810ca4e050da5ce86a8524c62a
+    author_login: FarmingWon
+    author_url: https://github.com/FarmingWon
 - repo: datascience-labs/TaxoCal
   title: TaxoCal
   owner: datascience-labs
