@@ -46,3 +46,7 @@
 	path = projects/TaxoCal
 	url = https://github.com/datascience-labs/TaxoCal.git
 	branch = main
+[submodule "projects/HSG"]
+	path = projects/HSG
+	url = https://github.com/datascience-labs/HSG.git
+	branch = main
