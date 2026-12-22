@@ -4,7 +4,7 @@ title: Hyeon gi Lee
 position: Undergraduate
 github: Hyeon gi Lee
 kname : 이현기
-cv: https://drive.google.com/file/d/1W_zVu84eRaafaLH6wGx431NGvPE5OXZQ/view?usp=sharing, Hyeon gi Lee CV
+cv: https://drive.google.com/file/d/1oF2SRqYHQbsLDEmXq9h0TtHvoc0plhfj/view?usp=sharing, Hyeon gi Lee CV
 email: studio0402@gmail.com
 image: /images/team/이현기_프로필.png
 ---
@@ -15,4 +15,4 @@ If you have any questions, please feel free to contact me by email.
 
 
 <div class="head">Research interests</div>
-<span class="badge badge-info">Semantic Annotation</span><span class="badge badge-danger">Data Analysis</span>
+<span class="badge badge-info">Carbon-Aware Scheduling</span><span class="badge badge-danger">MLOps</span>
