@@ -10,7 +10,7 @@ image: /images/papers/aaai2027.png
 ref: AAAI 2027
 journal: "AAAI Conference on Artificial Intelligence (AAAI)"
 keywords: Time-Series Anomaly Detection, Hyperspherical Representation Learning, State Geometry
-feature: Top-Tier;Accepted;
+feature: Top-Tier;Oral;Accepted;
 venue: /images/papers/aaai2027.png
 ---
 
